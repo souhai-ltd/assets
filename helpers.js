@@ -29,7 +29,7 @@ if (pluralize != undefined) {
   }
 }
 
-helpers.registerHelper('ne', function (a, b) {
+helpers.ne = function (a, b) {
   return a !== b;
 });
 
