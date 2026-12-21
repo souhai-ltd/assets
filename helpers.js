@@ -29,8 +29,9 @@ if (pluralize != undefined) {
   }
 }
 
-helpers.ne = function (a, b) {
-  return a !== b;
+
+helpers.equal = function(a, b) {
+  return a === b
 };
 
 
