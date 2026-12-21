@@ -29,6 +29,11 @@ if (pluralize != undefined) {
   }
 }
 
+helpers.registerHelper('ne', function (a, b) {
+  return a !== b;
+});
+
+
 
 // this is just an initial stab at it.  
 // i think it might need to render handlebars etc.
